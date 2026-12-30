@@ -1,0 +1,239 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: 'Exo 2', 'Segoe UI', system-ui, sans-serif;
+    background-color: #051029;
+    color: #eef6ff;
+    overflow: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Chakra Petch', 'Exo 2', 'Segoe UI', sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 9px;
+    height: 9px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #071636;
+    border-left: 1px solid #173a7a;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #38bdf8, #1d4ed8);
+    border-radius: 4px;
+    border: 1px solid #93c5fd;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #facc15, #ea580c);
+  }
+}
+
+.font-pixel {
+  font-family: 'Press Start 2P', 'Chakra Petch', monospace;
+}
+
+.font-display {
+  font-family: 'Chakra Petch', 'Exo 2', sans-serif;
+}
+
+/* Signature Nintendo 3DS / Level-5 Royal-Blue Pixel Grid Backdrop */
+.n3ds-bg {
+  background-color: #061534;
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.22) 0%, transparent 55%),
+    radial-gradient(circle at 85% 90%, rgba(250, 204, 21, 0.1) 0%, transparent 45%),
+    linear-gradient(rgba(56, 189, 248, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px, 24px 24px;
+}
+
+/* Optional crisp 3DS Dual-Screen LCD subpixel scanlines */
+.n3ds-lcd-overlay {
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 0, 0, 0.14) 0px,
+      rgba(0, 0, 0, 0.14) 1px,
+      transparent 1px,
+      transparent 3px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 1px,
+      transparent 1px,
+      transparent 3px
+    );
+}
+
+/* Level-5 Beveled 3DS Window Panel */
+.n3ds-panel {
+  background: linear-gradient(180deg, #0f295e 0%, #0a1c44 55%, #081637 100%);
+  border: 2px solid #2b6cb0;
+  box-shadow:
+    inset 0 1px 0 rgba(186, 230, 253, 0.28),
+    inset 0 -2px 0 rgba(2, 6, 23, 0.55),
+    0 4px 0 rgba(2, 8, 24, 0.85),
+    0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.n3ds-panel-gold {
+  background: linear-gradient(180deg, #16316b 0%, #0b1e48 65%, #081533 100%);
+  border: 2px solid #facc15;
+  box-shadow:
+    inset 0 1px 0 rgba(254, 240, 138, 0.45),
+    inset 0 -2px 0 rgba(120, 53, 15, 0.5),
+    0 4px 0 #422006,
+    0 0 24px rgba(250, 204, 21, 0.14);
+}
+
+/* Iconic 3DS Slanted Header Ribbon */
+.n3ds-header-bar {
+  background: linear-gradient(90deg, #0c4a6e 0%, #1d4ed8 45%, #0f295e 100%);
+  border-bottom: 2px solid #38bdf8;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.n3ds-stripe-gold {
+  background: repeating-linear-gradient(
+    -55deg,
+    #facc15,
+    #facc15 8px,
+    #eab308 8px,
+    #eab308 16px
+  );
+}
+
+.n3ds-text-shadow {
+  text-shadow: 2px 2px 0 #020817, 0 0 10px rgba(56, 189, 248, 0.25);
+}
+
+/* Glossy 3D-Beveled Tactile 3DS Buttons */
+.n3ds-btn {
+  border-width: 2px;
+  border-style: solid;
+  font-family: 'Chakra Petch', sans-serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.55),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.25),
+    0 3px 0 rgba(2, 6, 23, 0.85);
+  transition: transform 80ms ease, filter 120ms ease, box-shadow 80ms ease;
+}
+
+.n3ds-btn:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+
+.n3ds-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.3),
+    0 1px 0 rgba(2, 6, 23, 0.85);
+}
+
+.n3ds-btn-gold {
+  background: linear-gradient(180deg, #fef08a 0%, #facc15 48%, #ea580c 100%);
+  border-color: #fef9c3;
+  color: #0f172a;
+}
+
+.n3ds-btn-blue {
+  background: linear-gradient(180deg, #38bdf8 0%, #0284c7 50%, #1d4ed8 100%);
+  border-color: #bae6fd;
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.65);
+}
+
+.n3ds-btn-green {
+  background: linear-gradient(180deg, #4ade80 0%, #16a34a 52%, #15803d 100%);
+  border-color: #bbf7d0;
+  color: #052e16;
+}
+
+.n3ds-btn-steel {
+  background: linear-gradient(180deg, #27447a 0%, #162a54 52%, #0e1d3d 100%);
+  border-color: #60a5fa;
+  color: #e0f2fe;
+}
+
+/* Segmented 3DS RPG Stat Bar */
+.n3ds-stat-track {
+  background: #040d22;
+  border: 1px solid #1e40af;
+  box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.8);
+  position: relative;
+  overflow: hidden;
+}
+
+.n3ds-stat-fill {
+  position: relative;
+  overflow: hidden;
+  transition: width 200ms ease-out;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35);
+}
+
+.n3ds-stat-fill::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0px,
+    transparent 6px,
+    rgba(2, 6, 23, 0.38) 6px,
+    rgba(2, 6, 23, 0.38) 8px
+  );
+}
+
+/* Retro 3DS Character Portrait Card Frame */
+.n3ds-portrait-frame {
+  background: radial-gradient(circle at 50% 30%, #1d4ed8 0%, #0a1b42 75%, #040b1d 100%);
+  border: 2px solid #7dd3fc;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.25),
+    0 3px 0 #020817;
+}
+
+@keyframes hissatsuFlash {
+  0% {
+    transform: scale(0.82) skewX(-10deg) translateX(-20px);
+    opacity: 0;
+  }
+  12% {
+    transform: scale(1.04) skewX(-5deg) translateX(0);
+    opacity: 1;
+  }
+  85% {
+    transform: scale(1) skewX(-3deg) translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.06) skewX(0deg) translateX(18px);
+    opacity: 0;
+  }
+}
+
+.animate-hissatsu {
+  animation: hissatsuFlash 2.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes scanPulse {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+.animate-led {
+  animation: scanPulse 2s ease-in-out infinite;
+}

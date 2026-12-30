@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Compilados y releases locales (se generan en GitHub Actions)
+dist/
+dist-electron/
+release/
+release-*/
+
+# Cachés de TypeScript y herramientas
+*.tsbuildinfo
+.vite/
+
+# Logs y archivos del sistema
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
